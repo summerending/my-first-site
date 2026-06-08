@@ -6,14 +6,14 @@ function App() {
       <section className="hero">
         <p className="eyebrow">My First Website</p>
 
-        <h1>你好，我是 Ningjie</h1>
+        <h1>你好，我是 吴宁杰</h1>
 
         <p className="intro">
           这是我亲手部署上线的第一个网页。我正在学习如何运行项目、使用 GitHub，并把网站发布到互联网上。
         </p>
 
         <div className="actions">
-          <a href="mailto:your-email@example.com" className="button">
+          <a href="mailto:1109076496@qq.com" className="button">
             联系我
           </a>
           <a href="https://github.com/" className="link" target="_blank">
